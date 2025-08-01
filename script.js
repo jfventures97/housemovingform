@@ -75,7 +75,9 @@ submitButton.addEventListener ('click', function() {
   phoneNumber: document.querySelector('input[placeholder="Phone Number"]').value,
   moveDate: document.querySelector('input[placeholder="Date of Move"]').value,
   moveTime: document.querySelector('input[placeholder="Time of Move"]').value,
-  movePrice : document.querySelector('input[placeholder="Total Charges"]').value
+  movePrice : document.querySelector('input[placeholder="Total Charges"]').value,
+  pickupLocation : document.querySelector('input[placeholder="Pickup Location"]').value,
+  deliveryLocation : document.querySelector('input[placeholder="Delivery Location"]').value  
 };
 
 const message = `📦 New Moving Request:
@@ -85,7 +87,9 @@ Delivery: ${formData.deliveryAddress}
 Phone: ${formData.phoneNumber}
 Date: ${formData.moveDate}
 Time: ${formData.moveTime}
-Price: ${formData.movePrice};`
+Price: ${formData.movePrice};
+
+📌 Location: ${formData.pickupLocation};`
 
 // First recipient (e.g., Team)
 const waURL1 = `https://wa.me/60165780021?text=${encodeURIComponent(message)}`;
