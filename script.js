@@ -73,20 +73,22 @@ submitButton.addEventListener ('click', function() {
   pickupAddress: document.querySelector('textarea[placeholder="Pickup Address"]').value,
   deliveryAddress: document.querySelector('textarea[placeholder="Delivery Address"]').value,
   phoneNumber: document.querySelector('input[placeholder="Phone Number"]').value,
-  items: document.querySelector('input[placeholder="Items to Move"]').value,
   moveDate: document.querySelector('input[placeholder="Date of Move"]').value,
-  moveTime: document.querySelector('input[placeholder="Time of Move"]').value
+  moveTime: document.querySelector('input[placeholder="Time of Move"]').value,
+  movePrice : document.querySelector('input[placeholder="Total Charges"]').value
 };
 
 const message = `📦 New Moving Request:
-👤 Name: ${formData.customerName}
-📍 Pickup: ${formData.pickupAddress}
-📦 Delivery: ${formData.deliveryAddress}
-📞 Phone: ${formData.phoneNumber}
-📋 Items: ${formData.items}
-📅 Date: ${formData.moveDate}
-⏰ Time: ${formData.moveTime}`;
+Name: ${formData.customerName}
+Pickup: ${formData.pickupAddress}
+Delivery: ${formData.deliveryAddress}
+Phone: ${formData.phoneNumber}
+Date: ${formData.moveDate}
+Time: ${formData.moveTime}
+Price: ${formData.movePrice};`
 
-const waURL = `https://wa.me/60165780021?text=${encodeURIComponent(message)}`;
-window.open(waURL, '_blank');
+// First recipient (e.g., Team)
+const waURL1 = `https://wa.me/60165780021?text=${encodeURIComponent(message)}`;
+window.open(waURL1, '_blank');
+
 })
