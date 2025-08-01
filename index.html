@@ -1,0 +1,36 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My JS Project</title>
+  
+  <!-- Link to CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<h1>House Moving / Delivery Template</h1>
+<form id="movingForm">
+    <input type="text" placeholder="Customer Name" required><br>
+    <textarea class="autoExpand" placeholder="Pickup Address" rows="2"></textarea>
+    <textarea class="autoExpand" placeholder="Delivery Address" rows="2"></textarea>
+
+    <input type="tel" placeholder="Phone Number" required><br>
+    <input type="text" placeholder="Items to Move" required><br>
+    <input type="date" placeholder="Date of Move" required><br>
+    <input type="time" placeholder="Time of Move" required><br>
+    <textarea class="autoExpand" placeholder="Remarks" rows="2"></textarea>
+    <h3>Upload Images</h3>
+<div id="dropZone">Drag & Drop Images Here or Click to Browse</div>
+<input type="file" id="imageUpload" accept="image/*" multiple style="display:none;">
+<div id="previewContainer"></div>
+
+      <button id="submit" type="submit">Submit</button>
+  </form>
+
+  <!-- Link to JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
